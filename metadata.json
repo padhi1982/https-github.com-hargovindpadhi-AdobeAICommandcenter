@@ -1,0 +1,5 @@
+{
+  "name": "Adobe Platform AI Command Center",
+  "description": "An AI-powered dashboard for monitoring Adobe platform incidents from ServiceNow, JIRA, and Adobe I/O. It provides system health statuses, incident analysis, and self-healing suggestions powered by Gemini.",
+  "requestFramePermissions": []
+}
